@@ -1,0 +1,4 @@
+4 by 4 tables: 90 solutions, all six second-row profiles verified
+Root rounding and restart widths: 72660 rational cases
+Suffix test: 465 objects, 210 orders, 74970 rejected paths, 22215 duplicate descriptions excluded
+Uniform range: exact survivor and output counts through depth 24 for sizes 1..257

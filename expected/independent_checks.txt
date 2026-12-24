@@ -1,0 +1,13 @@
+1. §1 4x4 binary tables example: exact Z=90, breakdown 6*(1+6+4*2), lengths 6 & 7 OK
+2. §1.2 triangle counterexample: span=1, mean=(2,2,2), exact Z=0 over 125 strings OK
+3. §2.2 mixed-sign complex energy identity: exact match (<1e-12) OK
+4. §3.2 Lemma 2 rescaling factor (pi/m)^N: >1 for 2<=r<=9 (e.g. (pi/2)^40=7.00e+07), <1 for r>=10 OK
+5. §4.2 rare binary row example: exact C', E[V^2], V_rare (and brute-force m=4,6) OK
+6. §5.1 allocation & cumulative rounding (incl. negative cumulatives): 100 cases OK
+7. §6.2 g(x) envelope 2^{-5K} > e^{-5K}+2e^{-6K} and sum < e^{-3K} for K=1..100 OK
+8. §6.4/App. A non-deduplicated seed list (121 blocks, 102 unique, 12603 dups rejected): 465/465 exact 1-to-1 coverage & both tie-break directions OK
+   App. B Family 1 Cesaro excess (n<=20000, 4999 terms): 1.11221 vs target 1.10995
+   App. B Family 2 Cesaro excess (n<=20000, 10000 terms): 1.10296 vs target 1.10995
+   App. B Family 3 Cesaro excess (n<=20000, 9999 terms): 1.10873 vs target 1.10995
+9. §7/App. B FDR exact B(M') (M'=1..256), cyclic constructions, exact small Z_n, Cesaro limit (1.10995), and integer oscillation (0.9992 vs 1.1315) OK
+ALL INDEPENDENT BOUNDED CHECKS PASSED!

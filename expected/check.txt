@@ -1,0 +1,6 @@
+K4 balanced strings 21952 solutions 136 admissible 56 prefixes 400 grade-two cross term -108/961
+K4 mixed strings 21952 solutions 104 admissible 56 prefixes 400 grade-two cross term -228/961
+Examples: 90 tables, empty triangle, four cuts, five rare-row orders
+Signed allocations and front/tail placements 3750
+Terminal rounding, including zero child mass 2187
+Fast Dice Roller ranges 2..128, depths 1..64

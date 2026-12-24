@@ -1,0 +1,8 @@
+  d=2 (r=5, p=631, n=2525): raw orders=1 (A0 row disc=-1/2, max suffix disc=1), local unique orders=50, best suffix disc=1
+  d=4 (r=9, p=6563, n=52505): raw orders=1 (A0 row disc=-3/2, max suffix disc=2), local unique orders=84, best suffix disc=1
+  d=6 (r=13, p=28571, n=342853): raw orders=1 (A0 row disc=-5/2, max suffix disc=3), local unique orders=90, best suffix disc=1
+  d=8 (r=17, p=83537, n=1336593): raw orders=1 (A0 row disc=-7/2, max suffix disc=4), local unique orders=89, best suffix disc=1
+Inherited-label collision & local-numbering repair: verified for d in {2,4,6,8}
+Exact 3-wise independence over F_7 (343 seeds) and label-order invariance verified
+Downstream coverage & sampling (465 2-regular K7 graphs, full I_U0 scan): raw-label covers 108/465 (357 omitted, uniformity broken); local-numbering covers 465/465 (p=11: 194 blocks, 20487 dup rejected; p=2411: 161 blocks, 16923 dup rejected; exact 1/465 uniformity restored)
+Appendix B (B.1) vs Ordentlich-Roth log2(n)+O(1) gap verified for n in {20,40,80,160}
